@@ -110,6 +110,8 @@ createRoot(document.getElementById('root')).render(
         <Route path="/portfolios" element={<Portfolios/>}>
         
         </Route>
+
+        <Route path="/ESC-submission" element={Redirect("https://forms.gle/zFjSqiZhqnxNwU8E9")}></Route>
       </Routes>
     </HashRouter>
   // </StrictMode>,
